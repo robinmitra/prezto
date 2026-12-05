@@ -85,9 +85,6 @@ export NVM_DIR="$HOME/.nvm"
 # Python
 eval "$(pyenv init -)"
 
-# Flutter
-eval "$(pyenv init -)"
-
 ##########
 # Others #
 ##########
@@ -110,6 +107,10 @@ source /opt/homebrew/opt/git-extras/share/git-extras/git-extras-completion.zsh
 # Tells `pinentry`, the software GPG uses for entering passcode, where to prompt for passcode.
 # This will allow signing commits from command line Git.
 export GPG_TTY=$(tty)
+
+# Claude Code (in .zshrc not .zshenv because this only matters for interactive sessions).
+export CLAUDE_CODE_NO_FLICKER=1
+export CLAUDE_CODE_FORK_SUBAGENT=1
 
 # For uv
 . "$HOME/.local/bin/env"
