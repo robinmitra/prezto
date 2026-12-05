@@ -262,7 +262,7 @@ if ! zstyle -t ':prezto:module:git:alias' skip; then
   alias gtv='git verify-tag'
 
   # Working Copy (w)
-  alias gws='git status --ignore-submodules=$_git_status_ignore_submodules --short'
+  #alias gws='git status --ignore-submodules=$_git_status_ignore_submodules --short'
   alias gwS='git status --ignore-submodules=$_git_status_ignore_submodules'
   alias gwd='git diff --no-ext-diff'
   alias gwD='git diff --no-ext-diff --word-diff'
